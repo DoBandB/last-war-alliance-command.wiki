@@ -1,4 +1,6 @@
 Welcome to the last-war-alliance-command wiki!
+
+
 Home
 War Command is a comprehensive tactical companion web application designed for leaders (R4/R5) and active players of Last War: Survival Game. It provides real-time timer management, statistical analysis, and event tracking to optimize alliance performance and server-wide coordination.
 
